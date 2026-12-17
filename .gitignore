@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+FusionAlign/_update/
+.DS_Store
